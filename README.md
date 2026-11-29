@@ -2,7 +2,7 @@
 
 <img src="src/assets/icon.png" width="104" height="104" alt="Mobile Preview ikonkasi">
 
-# 📱 Mobile Preview 1.1 — veb-loyihalar uchun telefon emulyatori
+# 📱 Mobile Preview 1.2 — veb-loyihalar uchun telefon emulyatori
 
 **Saytingiz iPhone, Samsung Galaxy, Redmi, Pixel va iPad ekranlarida qanday ko‘rinishini bir vaqtning o‘zida ko‘rsatadigan Windows va macOS ilovasi**
 
@@ -14,7 +14,7 @@ Haqiqiy qurilma emulyatsiyasi · Bir nechta qurilma yonma-yon · Dev serverni av
 ![Chromium](https://img.shields.io/badge/Chrome_DevTools-Protocol-4285F4?logo=googlechrome&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-vanilla-F7DF1E?logo=javascript&logoColor=black)
 ![Node.js](https://img.shields.io/badge/Node.js-22.12%2B-5FA04E?logo=nodedotjs&logoColor=white)
-![Versiya](https://img.shields.io/badge/versiya-1.1.0-3DDC97)
+![Versiya](https://img.shields.io/badge/versiya-1.2.0-3DDC97)
 ![Til](https://img.shields.io/badge/Til-O%CA%BBzbek%20%C2%B7%20%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%C2%B7%20English-1EB53A)
 ![Smoke test](https://img.shields.io/badge/smoke_test-12_ssenariy-success)
 [![License](https://img.shields.io/badge/License-MIT-yellow)](LICENSE)
@@ -25,7 +25,7 @@ Haqiqiy qurilma emulyatsiyasi · Bir nechta qurilma yonma-yon · Dev serverni av
 
 <br>
 
-[![macOS yuklab olish](https://img.shields.io/badge/macOS-Apple_Silicon_DMG-111111?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/ismoillooff/Mobile-Preview/releases/download/v1.1.0/MobilePreview-1.1.0-mac-arm64.dmg)
+[![macOS yuklab olish](https://img.shields.io/badge/macOS-Apple_Silicon_DMG-111111?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/ismoillooff/Mobile-Preview/releases/download/v1.2.0/MobilePreview-1.2.0-mac-arm64.dmg)
 &nbsp;
 
 [![Portable .exe yuklab olish](https://img.shields.io/badge/Yuklab_olish-Portable_.exe-3DDC97?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/ismoillooff/Mobile-Preview/releases/download/v1.0.0/MobilePreview-Portable.exe)
@@ -38,7 +38,7 @@ Haqiqiy qurilma emulyatsiyasi · Bir nechta qurilma yonma-yon · Dev serverni av
   <img src="docs/screenshots/hero.png" alt="Mobile Preview: iPhone 15 Pro, Galaxy S24 va iPad mini bitta sahifani yonma-yon ko‘rsatmoqda" width="100%">
 </p>
 
-> macOS uchun v1.1.0, Windows uchun v1.0.0 tayyor paketlari quyida.
+> macOS uchun v1.2.0, Windows uchun v1.0.0 tayyor paketlari quyida.
 
 ---
 
@@ -112,7 +112,7 @@ Bu oddiy “kichraytirilgan brauzer oynasi” emas. Har bir ekran — Chromium�
 
 Barcha versiyalar va reliz izohlari: **[Releases](https://github.com/ismoillooff/Mobile-Preview/releases)**.
 
-macOS 13+ va Apple Silicon (M1/M2/M3/M4 va yangilari) uchun [DMG faylini yuklab oling](https://github.com/ismoillooff/Mobile-Preview/releases/download/v1.1.0/MobilePreview-1.1.0-mac-arm64.dmg). DMG ichidagi Mobile Preview ilovasini Applications papkasiga sudrang. Bu build mahalliy imzolangan, Apple notarizatsiyasidan o‘tmagan. Agar macOS ochishni bloklasa, System Settings → Privacy & Security → Open Anyway orqali tasdiqlang. Intel Mac uchun manba koddan build qilish mumkin, tayyor Intel paketi chiqarilmagan.
+macOS 13+ va Apple Silicon (M1/M2/M3/M4 va yangilari) uchun [DMG faylini yuklab oling](https://github.com/ismoillooff/Mobile-Preview/releases/download/v1.2.0/MobilePreview-1.2.0-mac-arm64.dmg). DMG ichidagi Mobile Preview ilovasini Applications papkasiga sudrang. Bu build mahalliy imzolangan, Apple notarizatsiyasidan o‘tmagan. Agar macOS ochishni bloklasa, System Settings → Privacy & Security → Open Anyway orqali tasdiqlang. Intel Mac uchun manba koddan build qilish mumkin, tayyor Intel paketi chiqarilmagan.
 
 **Tizim talablari:** Windows 10 yoki 11 (x64), ~400 MB bo‘sh joy. Node.js, brauzer yoki .NET kerak emas — hammasi ilova ichida.
 
@@ -652,7 +652,7 @@ gh release create v1.0.1 dist/MobilePreview-Portable.exe dist/MobilePreview-Setu
   --title "Mobile Preview 1.0.1" --notes "O‘zgarishlar ro‘yxati"
 ```
 
-Yuklab olish tugmalari platformaga mos relizga bog‘langan. macOS tugmasi v1.1.0 DMG paketini, Windows tugmalari v1.0.0 EXE paketlarini ochadi.
+Yuklab olish tugmalari platformaga mos relizga bog‘langan. macOS tugmasi v1.2.0 DMG paketini, Windows tugmalari v1.0.0 EXE paketlarini ochadi.
 
 > [!NOTE]
 > NSIS (o‘rnatuvchi yig‘uvchi) Windows’ning 260 belgilik yo‘l cheklovini qo‘llab-quvvatlamaydi. Loyiha juda chuqur papkada bo‘lsa, `extractAppPackage.nsh` topilmadi xatosi chiqadi — loyihani qisqa yo‘lga (masalan, `C:\src\Mobile-Preview`) ko‘chirib yig‘ing.

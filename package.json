@@ -1,7 +1,7 @@
 {
   "name": "mobile-preview",
   "productName": "Mobile Preview",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Desktop emulator that shows how web projects look on real phone and tablet screens.",
   "main": "src/main.js",
   "author": {
